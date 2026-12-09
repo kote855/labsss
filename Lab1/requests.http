@@ -1,0 +1,11 @@
+### Запрос 1: hello без параметра
+GET http://localhost:8080/hello
+
+### Запрос 2: hello с параметром name=Petya
+GET http://localhost:8080/hello?name=Petya
+
+### Запрос 3: добавление элемента в ArrayList
+GET http://localhost:8080/update-array?s=Cherry
+
+### Запрос 4: показать ArrayList
+GET http://localhost:8080/show-array
